@@ -18,7 +18,7 @@ public class CalloutName : CalloutAPI.Callout
 
 In a future update, it'll be extended with an author property, so it'll be displayed like:
 ```cs
-<CalloutName> by <Author> loaded.
+<CalloutName> <Version> by <Author> loaded.
 ```
 ------------
 ## Name
