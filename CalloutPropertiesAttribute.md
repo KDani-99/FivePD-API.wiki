@@ -10,6 +10,9 @@ using CalloutAPI;
 
 [CalloutProperties("CalloutName", "1.0", Probability.High)]
 public class CalloutName : CalloutAPI.Callout
+{
+// ...
+}
 ```
 ------------
 ## Name
