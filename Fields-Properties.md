@@ -5,8 +5,9 @@ Usage status shows you which field/property you need to use and avoid.
 
 **As the API is still in Beta, these might change in the future.**
 
-###### AssignedPlayers
 ------------
+## AssignedPlayers
+
 Type:  ```List<Ped>```
 Usage status: **Required**
 
@@ -20,8 +21,8 @@ PS: It will be changed in a later version to **Player** instead of **Ped**.
 ```cs
 public List<Ped> AssignedPlayers;
 ```
-###### CalloutDescription
-------------
+## CalloutDescription
+
 Type:  ```string```
 Usage status: **Required**
 
@@ -29,8 +30,8 @@ The description of the callout that will be displayed in the computer (in the de
 ```cs
  public string CalloutDescription;
 ```
-###### ShortName
-------------
+## ShortName
+
 Type:  ```string```
 Usage status: **Required**
 
@@ -38,8 +39,8 @@ The shortname of the callout that is displayed as a notification header.
 ```cs
 public string ShortName;
 ```
-###### CaseID
-------------
+## CaseID
+
 Type:  ```string```
 Usage status: **Do not use**
 
@@ -47,8 +48,8 @@ Case ID is a unique identifier. If someone wants to save the callout after compl
 ```cs
 public string CaseID;
 ```
-###### XP
-------------
+## XP
+
 Type:  ```uint```
 Usage status: **Optional**
 
@@ -58,8 +59,8 @@ XP is part of the progression system. Server owners have the ability to **enable
 ```cs
 public uint XP;
 ````
-###### ResponseCode
-------------
+## ResponseCode
+
 Type:  ```int```
 Usage status: **Required**
 
@@ -68,8 +69,8 @@ This code will be displayed in the computer (detailed view). If the response cod
 ```cs
 public int ResponseCode;
 ```
-###### StartDistance
-------------
+## StartDistance
+
 Type:  ```float```
 Usage status: **Required**
 
@@ -78,8 +79,8 @@ How far a player needs to be to trigger the call.
 ```cs
 public float StartDistance;
 ```
-###### Location
-------------
+## Location
+
 Type:  ```Vector3```
 Usage status: **Required**
 
@@ -87,8 +88,8 @@ Location of the callout. This position will be marked on the map and set as a wa
 ```cs
 public Vector3 Location;
 ```
-###### Marker
-------------
+## Marker
+
 Type:  ```Blip```
 Usage status: **Do not use**
 
@@ -96,8 +97,8 @@ This Blip will be displayed on the map. The properties of the blip (eg. color, r
 ```cs
 public Blip Marker;
 ```
-###### Identifier
-------------
+## Identifier
+
 Type:  ```string```
 Usage status: **Do not use**
 
@@ -105,8 +106,8 @@ Identifier is a globally unique identifier (GUID). It is used to identify a call
 ```cs
 public string Identifier;
 ```
-###### Started
-------------
+## Started
+
 Type:  ```bool```
 Usage status: **Do not use**
 
