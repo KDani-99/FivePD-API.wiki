@@ -16,7 +16,7 @@ By default, \`AssignedPlayers\` contains (Ped) the client who received the callo
 **Only** assigned players can start a call, so if someone gets close enough and the list does not contain the player, the call won't start.
 
 There is an event for detecting new players in the call.
-Players are automatically added/removed, so** you should leave** it as it is.
+Players are automatically added/removed, so** you should leave** it as is.
 
 PS: It will be changed in a later version to **Player** instead of **Ped**.
 ```cs
