@@ -1,1 +1,0 @@
-Explaining every field from the API.
