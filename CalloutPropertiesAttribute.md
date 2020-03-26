@@ -2,23 +2,14 @@ Each callout is required to have a general information. Similar to LSPDFR's Call
 
 We plan to add more callout properties in the future, but for now, it's enough.
 
-What does it look like?
-
+Usage:
 ```cs
-    public class CalloutPropertiesAttribute : Attribute
-    {
-        public string name { get; private set; }
-        public string version { get; private set; }
+using CitizenFX.Core;
+using static CitizenFX.Core.Native.API;
+using CalloutAPI;
 
-        public Callout.Probability probability { get; private set; }
-
-        public CalloutPropertiesAttribute(string name, string version,Callout.Probability probability)
-        {
-            this.name = name;
-            this.version = version;
-            this.probability = probability;
-        }
-    }
+[CalloutProperties("CalloutName", "1.0", Probability.High)]
+public class CalloutName : CalloutAPI.Callout
 ```
 ------------
 ## Name
