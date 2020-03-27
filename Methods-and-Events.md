@@ -1,5 +1,89 @@
 # Methods
 
+## InitBase
+
+Initializes the callout.<br/>
+Must be called from the constructor of your callout.
+
+Params:
+- location<br/>
+**Type**: Vector3<br/>
+**Description**: The world location of the callout.
+
+InitBase creates default values for the callout.
+```cs
+protected void InitBase(Vector3 location)
+{
+    this.AssignedPlayers = new List<Ped>();
+    this.AssignedPlayers.Add(Game.PlayerPed);
+    this.CalloutDescription = "<Unnamed Callout Description>";
+    this.ShortName = "<Unnamed Callout>";
+    this.ResponseCode = -1;
+    this.Location = location;
+    this.Identifier = Guid.NewGuid().ToString();
+}
+```
+And you have to call it like:
+```cs
+public MyCallout()
+{
+    // in the constructor
+    base.InitBase(new Vector3(0,0,0)); // callout location
+    // and other details of the call
+    this.ShortName = "CalloutName";
+    this.CalloutDescription = "Default Description";
+    this.ResponseCode = 3;
+    this.StartDistance = 20f;
+}
+```
+
+## SpawnPed
+
+Spawns a networked ped, so others can interact with it as well and not just the callout receiver.<br/>
+Ped and Vehicle spawning **should always happen** in the Init() method.
+
+Params:
+- pedHash<br/>
+**Type**: PedHash<br/>
+**Description**: PedHash.
+- location<br/>
+**Type**: Vector3<br/>
+**Description**: The location where the ped spawns.
+- heading<br/>
+**Type**: float<br/>
+**Description**: The direction where the ped is heading (0-360 deg).
+
+```cs
+Ped ped; // Global Ped
+public async override Task Init()
+{
+  ped = await SpawnPed(PedHash.ChinGoonCutscene, this.Location,12);
+}
+```
+
+## SpawnVehicle
+Spawns a networked vehicle, so others can interact with it as well and not just the callout receiver.<br/>
+Ped and Vehicle spawning **should always happen** in the Init() method.
+
+Params:
+- vehicleHash<br/>
+**Type**: VehicleHash<br/>
+**Description**: VehicleHash.
+- location<br/>
+**Type**: Vector3<br/>
+**Description**: The location where the vehicle spawns.
+- heading<br/>
+**Type**: float<br/>
+**Description**: The direction where the vehicle is heading (0-360 deg).
+
+```cs
+Vehicle veh; // Global Vehicle
+public async override Task Init()
+{
+  veh = await SpawnPed(VehicleHash, this.Location,12);
+}
+```
+
 # Events
 
 Events are triggered when specific, pre-defined events occur in the game. These can be useful to attach your own logic to interact with the world when these events happen.<br/>
@@ -7,8 +91,9 @@ Events are triggered when specific, pre-defined events occur in the game. These 
 ## OnStart
 Triggered when the player gets in range of the callout.<br/>
 **Note: You must call the base OnStart event in your overridden OnStart event, as it changes a few data which is necessary to have a properly working callout.**<br/>
+
 Params:
-1. closest<br/>
+- closest<br/>
 **Type**: Ped<br/>
 **Description**: The closest player's ped will be passed as a parameter. (Only players from AssignedPlayers are checked)
 ```cs
@@ -36,8 +121,9 @@ public override void OnStart(Ped closest)
 
 Triggered when the player requests backup. The backup code will be passed as a parameter.<br/>
 You can create specific events to happen here, such as make the ped flee, etc.<br/>
+
 Params:
-1. code<br/>
+- code<br/>
 **Type**: int<br/>
 **Description**: Backup code (1,2,3 or 99)
 ```cs
@@ -53,7 +139,7 @@ public override void OnBackupCalled(int code)
 ## OnBackupReceived
 Triggered when someone accepts the backup. It may happen multiple times, depending on how many players accept it.<br/>
 Params:
-1. player<br/>
+- player<br/>
 **Type**: Player<br/>
 **Description**: The player who accepted the backup request.
 
@@ -70,7 +156,7 @@ public override void OnBackupReceived(Player player)
 ## OnPlayerRevokedBackup
 Triggered when someone who accepted the backup revokes it or cancels the call.<br/>
 Params:
-1. player<br/>
+- player<br/>
 **Type**: Player<br/>
 **Description**: The player who revoked the backup.
 ```cs
