@@ -1,5 +1,28 @@
+# Required methods and events for a callout
+
+The following methods and events must be in your callout, otherwise it won't work.
+- [Init]()
+
 # Methods
 
+Available API methods.
+
+## Init
+
+Use this to spawn peds and set properties instead of OnAccept event!
+
+```cs
+public virtual async Task Init() { }
+```
+You must override this method.
+```cs
+public override async Task Init()
+{
+// Must be called here!
+base.OnAccept();
+// Spawn peds here
+}
+```
 ## InitBase
 
 Initializes the callout.<br/>
@@ -109,7 +132,7 @@ Params:
 **Description**: Blip sprite.
 - (optional) alpha<br/>
 **Type**: int<br/>
-**Default value**: 100br/>
+**Default value**: 100<br/>
 **Description**: The opacity of the circle (100% by default).
 
 ```cs
