@@ -1,7 +1,10 @@
 # Required methods and events for a callout
 
-The following methods and events must be in your callout, otherwise it won't work.
-- [Init]()
+The following methods and events must be in your callout class, otherwise it won't work.
+- [Init](https://github.com/KDani-99/FivePD-API/wiki/Methods-and-Events#Init)
+- [OnStart](https://github.com/KDani-99/FivePD-API/wiki/Methods-and-Events#OnStart)
+
+All other methods/events can be used, but these are necessary. Check out the callout examples if it's not clean how to use it.
 
 # Methods
 
