@@ -87,6 +87,34 @@ public async override Task Init()
 # Events
 
 Events are triggered when specific, pre-defined events occur in the game. These can be useful to attach your own logic to interact with the world when these events happen.<br/>
+An event may happen **multiple** times.
+
+## OnAccept
+OnAccept will be called when the player accepts the call.<br/>
+You must call base.OnAccept(args) to initialize the callout with default properties.<br/>
+You don't need to pass any parameter if you don't want to change the default marker.
+
+Params:
+- (optional) circleRadius<br/>
+**Type**: float<br/>
+**Default value**: 75f
+**Description**: The radius of the circle on the map.
+- (optional) blipColor<br/>
+**Type**: BlipColor<br/>
+**Default value**: BlipColor.Yellow<br/>
+**Description**: The color of the Blip.
+- (optional) sprite<br/>
+**Type**: BlipSprite<br/>
+**Default value**: BlipSprite.BigCircle<br/>
+**Description**: Blip sprite.
+- (optional) alpha<br/>
+**Type**: int<br/>
+**Default value**: 100br/>
+**Description**: The opacity of the circle (100% by default).
+
+```cs
+ protected void OnAccept(float circleRadius = 75f, BlipColor color = BlipColor.Yellow, BlipSprite sprite = BlipSprite.BigCircle, int alpha = 100)
+```
 
 ## OnStart
 Triggered when the player gets in range of the callout.<br/>
