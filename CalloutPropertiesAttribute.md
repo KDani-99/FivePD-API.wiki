@@ -16,7 +16,7 @@ public class CalloutName : CalloutAPI.Callout
 ```
 ![](https://github.com/KDani-99/FivePD-API/blob/master/Images/load.png)
 
-In a future update, it'll be extended with an author property, so it'll be displayed like:
+Displayed in the console like:
 ```cs
 <CalloutName> <Version> by <Author> loaded.
 ```
