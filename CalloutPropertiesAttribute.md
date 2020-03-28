@@ -8,7 +8,7 @@ using CitizenFX.Core;
 using static CitizenFX.Core.Native.API;
 using CalloutAPI;
 
-[CalloutProperties("CalloutName", "1.0", Probability.High)]
+[CalloutProperties("CalloutName","Author", "1.0", Probability.High)]
 public class CalloutName : CalloutAPI.Callout
 {
 // ...
