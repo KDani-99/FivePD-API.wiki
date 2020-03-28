@@ -18,7 +18,7 @@ public class CalloutName : CalloutAPI.Callout
 
 Displayed in the console like:
 ```cs
-<CalloutName> <Version> by <Author> loaded.
+<CalloutName> <Version> by <Author> has been loaded.
 ```
 ------------
 ## Name
