@@ -87,6 +87,16 @@ public async override Task Init()
 }
 ```
 
+## GetRandomPed
+Returns a random PedHash, excluding animals.
+
+Usage:
+```cs
+...
+PedHash randomPed = GetRandomPed(); 
+...
+```
+
 ## SpawnVehicle
 Spawns a networked vehicle, so others can interact with it as well and not just the callout receiver.<br/>
 Ped and Vehicle spawning **should always happen** in the Init() method.
