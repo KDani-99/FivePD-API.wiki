@@ -8,10 +8,10 @@ Old callouts are still compatible, but you might need to make a few changes.
 
 ## New Features
 [GUID](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#setpeddataint-networkidexpandoobject-peddata)<br/>
-[GetPedData](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#setpeddataint-networkidexpandoobject-peddata)<br/>
+[GetPedData](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#async-getpeddataint-networkid)<br/>
 [SetPedData](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#setpeddataint-networkidexpandoobject-peddata)<br/>
-[GetPlayerData](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#setpeddataint-networkidexpandoobject-peddata)<br/>
-[CheckRequirements](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#setpeddataint-networkidexpandoobject-peddata)
+[GetPlayerData](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#getplayerdata)<br/>
+[CheckRequirements](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#checkrequirements)
 
 ## GUID
 **(If you are using Visual Studio or JetBrains Rider, you might already have a GUID, so you can skip this step. However, if you are using *Command-line build with csc.exe*, you must specify a GUID)**<br/>
