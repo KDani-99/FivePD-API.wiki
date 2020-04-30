@@ -2,6 +2,8 @@
 You must use this API version for the latest  ( 1.0.5 ) FivePD version<br/>
 Old callouts are still compatible, but you might need to make a few changes.
 
+[**Download it here**](https://github.com/KDani-99/FivePD-API/releases/tag/0.6.4)
+
 **(If I missed something, feel free to open an issue)**
 
 ## New Features
