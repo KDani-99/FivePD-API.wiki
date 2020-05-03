@@ -10,7 +10,8 @@ Old callouts are still compatible, but you might need to make a few changes.
 [GUID](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#setpeddataint-networkidexpandoobject-peddata)<br/>
 [GetPedData](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#async-getpeddataint-networkid)<br/>
 [SetPedData](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#setpeddataint-networkidexpandoobject-peddata)<br/>
-[GetPlayerData](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#getplayerdata)<br/>
+[GetPlayerData (**New `Callsign` property**)](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#getplayerdata)<br/>
+[GetPlayerDataEvent (**New**)](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update/_edit#getplayerdata-event)<br/>
 [CheckRequirements](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#checkrequirements)
 
 ## GUID
@@ -216,6 +217,7 @@ You can obtain the following information about the player:
 - DisplayName `<string>`
 - Rank `<string>`
 - XP `<int>`
+- Callsign `<string>`
 
 To get the name of the player:
 ```cs
@@ -236,6 +238,20 @@ string rank = playerData.Rank;
 To get the XP:
 ```cs
 int xp = playerData.XP;
+```
+To get the Callsign:
+```cs
+int xp = playerData.Callsign;
+```
+
+## GetPlayerData Event
+
+You can now access the PlayerData object even outside of this API. To receive it, you must pass a Callback, and it returns the playerData dynamic object, which contains the same details as the dynamic that GetPlayerData() returns.
+```cs
+BaseScript.TriggerEvent("FivePD::Addons::GetPlayerData", new Action<object>((playerData) =>
+{
+   dynamic _playerData = playerData;
+}));
 ```
 
 ## CheckRequirements
