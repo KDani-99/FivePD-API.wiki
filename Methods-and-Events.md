@@ -252,7 +252,7 @@ public virtual void OnCancelAfter() { }
 ```
 You must override this method if you want to use it.
 ```cs
-public virtual void OnCancelAfter() 
+public override void OnCancelAfter() 
 { 
 // event logic
 }
