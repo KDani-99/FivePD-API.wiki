@@ -234,6 +234,7 @@ string department = playerData.Department;
 ```
 To get the department area:
 - Can be useful to when you are creating callouts for certain areas ( eg. Highway callouts, Park callouts etc.)
+- Use it in `CheckRequirements()`
 ```cs
 DepartmentArea area = playerData.DepartmentArea; 
 ```
