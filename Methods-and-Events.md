@@ -116,7 +116,7 @@ Params:
 Vehicle veh; // Global Vehicle
 public async override Task Init()
 {
-  veh = await SpawnPed(VehicleHash, this.Location,12);
+  veh = await SpawnVehicle(VehicleHash, this.Location,12);
 }
 ```
 
