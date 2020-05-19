@@ -36,6 +36,8 @@ By not specifying a GUID, a warning message will show up: **"No GUID"**.
 
 ## async GetPedData(int NetworkID)
 
+You _cannot_ use this method in the constructor.<br />
+
 - ```NetworkID``` `<int>` <br/>
 	- **Description**: Network id of the ped (ped.NetworkID)
 - **Returns**: `<dynamic>`
@@ -153,6 +155,8 @@ foreach (var elem in items)
 ```
 
 ## SetPedData(int NetworkID,ExpandoObject PedData)
+
+You _cannot_ use this method in the constructor.<br />
 
 - ```NetworkID``` `<int>` <br/>
 	- **Description**: NetworkId of the ped
