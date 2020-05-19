@@ -204,6 +204,7 @@ this.SetPedData(ped.NetworkId,pedData);
 
 - **Returns**: `<dynamic>`
 
+You _cannot_ use this method in the constructor.<br />
 Returns data of the Player who received the callout
 
 Usage:
