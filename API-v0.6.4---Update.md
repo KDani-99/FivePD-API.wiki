@@ -14,6 +14,11 @@ Old callouts are still compatible, but you might need to make a few changes.
 [GetPlayerDataEvent (**New**)](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#getplayerdata-event)<br/>
 [CheckRequirements](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#checkrequirements)
 
+**DEPRECATED:**
+```cs
+base.EndCallout(); // Do not use this!
+```
+
 ## GUID
 **(If you are using Visual Studio or JetBrains Rider, you might already have a GUID, so you can skip this step. However, if you are using *Command-line build with csc.exe*, you must specify a GUID)**<br/>
 <p align="center" style=";height:320px">
