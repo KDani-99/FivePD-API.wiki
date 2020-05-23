@@ -14,9 +14,9 @@ Old callouts are still compatible, but you might need to make a few changes.
 [GetPlayerDataEvent (**New**)](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#getplayerdata-event)<br/>
 [CheckRequirements](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#checkrequirements)
 
-**DEPRECATED:**
+**This method is going to change in the next API version:**
 ```cs
-base.EndCallout(); // Do not use this!
+base.EndCallout(); // (Might not work)
 ```
 
 ## GUID
