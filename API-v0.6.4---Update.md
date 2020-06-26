@@ -10,7 +10,7 @@ Old callouts are still compatible, but you might need to make a few changes.
 [GUID](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#setpeddataint-networkidexpandoobject-peddata)<br/>
 [GetPedData](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#async-getpeddataint-networkid)<br/>
 [SetPedData](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#setpeddataint-networkidexpandoobject-peddata)<br/>
-[GetPlayerData (**New `Callsign` and `DepartmentArea` property**)](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#getplayerdata)<br/>
+[GetPlayerData (**New `Callsign` property**)](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#getplayerdata)<br/>
 [GetPlayerDataEvent (**New**)](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#getplayerdata-event)<br/>
 [CheckRequirements](https://github.com/KDani-99/FivePD-API/wiki/API-v0.6.4---Update#checkrequirements)
 
@@ -224,7 +224,6 @@ dynamic playerData = this.GetPlayerData();
 You can obtain the following information about the player:
 - Department `<string>`
 - DepartmentID `<int>`
-- DepartmentArea `<enum>`
 - DisplayName `<string>`
 - Rank `<string>`
 - XP `<int>`
@@ -241,29 +240,6 @@ int departmentID = playerData.DepartmentID;
 To get the department:
 ```cs
 string department = playerData.Department;
-```
-To get the department area:
-- Can be useful to when you are creating callouts for certain areas ( eg. Highway callouts, Park callouts etc.)
-- Use it in `CheckRequirements()`
-```cs
-DepartmentArea area = playerData.DepartmentArea; 
-```
-Available areas (Can be found in the Callout class):
-```cs
-public enum DepartmentArea
-{
-    SANDY_SHORES = 0,
-    LOS_SANTOS = 1,
-    LOS_SANTOS_SOUTH = 2,
-    BLAINE_COUNTY = 3,
-    HIGHWAY = 4,
-    PALETO_BAY = 5,
-    PARKS = 6,
-    PORTS = 7,
-    LS_AIRPORT = 8,
-    SEA = 9,
-    FORT_ZANCUDO = 10
-}
 ```
 To get the rank:
 ```cs
