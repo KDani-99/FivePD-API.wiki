@@ -9,35 +9,35 @@ Since this API is not only for callouts, CalloutAPI.net.dll has been renamed to 
 # New features:
 
 **[Important changes (PR #44)](https://github.com/KDani-99/FivePD-API/pull/44)**<br/>
-**[Creating a FivePD plugin]()**<br/>
-**[Converting old callouts]()**
+**[Creating a FivePD plugin](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#creating-a-fivepd-plugin)**<br/>
+**[Converting old callouts](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#converting-old-callouts)**
 ## Utilities (namespace)
-**[Vector3Extensions]()**<br/>
-**[Around]()**
+**[Vector3Extensions](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#vector3extensions)**<br/>
+**[Around](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#around)**
 ## Callout
-**[ShowDialog]()**<br/>
-**[ShowNetworkedNotification]()**<br/>
-**[UpdateData]()**<br/>
-**[CalloutPropertiesAttribute]()**<br/>
+**[ShowDialog](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#showdialog)**<br/>
+**[ShowNetworkedNotification](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#shownetworkednotification)**<br/>
+**[UpdateData](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#updatedata)**<br/>
+**[CalloutPropertiesAttribute](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#calloutpropertiesattribute)**<br/>
 ## Events 
-**[OnCalloutReceived]()**<br/>
-**[OnCalloutAccepted]()**<br/>
-**[OnCalloutCompleted]()**<br/>
-**[OnDutyStatusChange]()**<br/>
-**[OnServiceCalled]()**<br/>
+**[OnCalloutReceived](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#oncalloutreceived)**<br/>
+**[OnCalloutAccepted](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#oncalloutaccepted)**<br/>
+**[OnCalloutCompleted](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#oncalloutcompleted)**<br/>
+**[OnDutyStatusChange](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#ondutystatuschange)**<br/>
+**[OnServiceCalled](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#onservicecalled)**<br/>
 ## Utilities (class)
 **[GetClosestPed]()**<br/>
-**[ForceCallout]()**<br/>
-**[GetCurrentCallout]()**<br/>
-**[GetCallouts]()**<br/>
-**[RequestService]()**<br/>
-**[CancelService]()**<br/>
-**[GetVehicleData]()**<br/>
-**[SetVehicleData]()**<br/>
-**[GetPedData]()**<br/>
-**[SetPedData]()**<br/>
-**[GetPlayerData]()**<br/>
-**[ExcludeVehicleFromTrafficStop]()**<br/>
+**[ForceCallout](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#forcecallout)**<br/>
+**[GetCurrentCallout](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#getcurrentcallout)**<br/>
+**[GetCallouts](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#getcallouts)**<br/>
+**[RequestService](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#requestservice)**<br/>
+**[CancelService](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#cancelservice)**<br/>
+**[GetVehicleData](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#getvehicledata)**<br/>
+**[SetVehicleData](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#setvehicledata)**<br/>
+**[GetPedData](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#getpeddata)**<br/>
+**[SetPedData](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#setpeddata)**<br/>
+**[GetPlayerData](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#getplayerdata)**<br/>
+**[ExcludeVehicleFromTrafficStop](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#excludevehiclefromtrafficstop)**<br/>
 ## Renamed
 
 We had to rename a few methods, making it more logical and easier to understand. These names will now reflect the real purpose of each method.
@@ -57,7 +57,7 @@ Examples: soon
 
 ## Callout class
 
-In v1.0, you can't specify the probability of your callout, but instead, server owners can change it in the callout config file (if you don't provide a config file with your callout, default config will be used. [Read more about callout config here here.](https://github.com/KDani-99/FivePD-API/blob/master/README.md#callout-config) ).
+In v1.0, you can't specify the probability of your callout, but instead, server owners can change it in the callout config file (if you don't provide a config file with your callout, default config will be used. [Read more about callout config here here.](https://github.com/KDani-99/FivePD-API/wiki/API-v1.0#callout-config) ).
 
 New features:
 
