@@ -10,9 +10,9 @@ All other methods/events can be used, but these are necessary. Check out the cal
 
 Available API methods.
 
-## Init
+## OnAccept
 
-Use this to spawn peds and set properties instead of OnAccept event!
+Use this to spawn peds and set properties.
 
 ```cs
 public virtual async Task OnAccept() { }
