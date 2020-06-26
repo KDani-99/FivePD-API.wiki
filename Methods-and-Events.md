@@ -1,10 +1,10 @@
 # Required methods and events for a callout
 
 The following methods and events must be in your callout class, otherwise it won't work.
-- [Init](https://github.com/KDani-99/FivePD-API/wiki/Methods-and-Events#Init)
+- [OnAccept](https://github.com/KDani-99/FivePD-API/wiki/Methods-and-Events#Init)
 - [OnStart](https://github.com/KDani-99/FivePD-API/wiki/Methods-and-Events#OnStart)
 
-All other methods/events can be used, but these are necessary. Check out the callout examples if it's not clean how to use it.
+All other methods/events can be used, but these are necessary. Check out the callout examples if you are not sure how to use them.
 
 # Methods
 
@@ -15,18 +15,17 @@ Available API methods.
 Use this to spawn peds and set properties instead of OnAccept event!
 
 ```cs
-public virtual async Task Init() { }
+public virtual async Task OnAccept() { }
 ```
 You must override this method.
 ```cs
-public override async Task Init()
+public override async Task OnAccept()
 {
-// Must be called here!
-base.OnAccept();
-// Spawn peds here
+   this.InitBlip(); // InitBlip must be called to spawn the default blip
+   // Spawn peds here
 }
 ```
-## InitBase
+## InitInfo
 
 Initializes the callout.<br/>
 Must be called from the constructor of your callout.
@@ -36,9 +35,9 @@ Params:
 **Type**: Vector3<br/>
 **Description**: The world location of the callout.
 
-InitBase creates default values for the callout.
+InitInfo initializes your callout with default values.
 ```cs
-protected void InitBase(Vector3 location)
+protected void InitInfo(Vector3 location)
 {
     this.AssignedPlayers = new List<Ped>();
     this.AssignedPlayers.Add(Game.PlayerPed);
@@ -54,7 +53,7 @@ And you have to call it like:
 public MyCallout()
 {
     // in the constructor
-    base.InitBase(new Vector3(0,0,0)); // callout location
+    base.InitInfo(new Vector3(0,0,0)); // callout location
     // and other details of the call
     this.ShortName = "CalloutName";
     this.CalloutDescription = "Default Description";
@@ -81,7 +80,7 @@ Params:
 
 ```cs
 Ped ped; // Global Ped
-public async override Task Init()
+public async override Task OnAccept()
 {
   ped = await SpawnPed(PedHash.ChinGoonCutscene, this.Location,12);
 }
