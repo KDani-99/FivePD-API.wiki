@@ -256,3 +256,5 @@ public override void OnCancelAfter()
 // event logic
 }
 ```
+
+For a more **[detailed Callout lifecycle documentation, click here](https://github.com/KDani-99/FivePD-API/wiki/Callout-lifecycle)**
