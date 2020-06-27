@@ -582,8 +582,6 @@ If no config file could be found, default values will be used.
 
 To start off, you need to inherit the `FivePD.API.Plugin` class. By doing that, FivePD will only load these resources from the "plugins" folder, if there weren't any errors in the loading process (so if FivePD fails to load, your plugins won't be started or it'll unload the plugins once an error occurs - prevents random `NullReferenceExceptions` ). Another important note is that the **constructor must be internal**, so FiveM won't start your plugins automatically.
 
-However, you can also create an individual resource, without the need of inheriting `FivePD.API.Plugin`, but that would require the users to manually start the script.
-
 Example:
 ```cs
 ...
