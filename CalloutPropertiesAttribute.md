@@ -2,10 +2,10 @@ Usage:
 ```cs
 using CitizenFX.Core;
 using static CitizenFX.Core.Native.API;
-using CalloutAPI;
+using FivePD.API;
 
 [CalloutProperties("CalloutName","Author", "1.0")]
-public class CalloutName : CalloutAPI.Callout
+public class CalloutName : Callout
 {
 // ...
 }
