@@ -16,7 +16,7 @@ Old callouts are still compatible, but you might need to make a few changes.
 
 **This method is going to change in the next API version:**
 ```cs
-base.EndCallout(); // (Might not work)
+base.EndCallout();
 ```
 
 ## GUID
