@@ -83,7 +83,8 @@ public async Task OnServiceCancelled(Utilities.Services service)
 
 ### TriggerEvents
 
-Most of the API methods can be accessed using `TriggerEvent`. More events will be added in future updates.
+An alternative way to utilize FivePD methods is using events. Most of these events work the same as the methods, except you don't need to reference the API ( so you can use these outside of the FivePD folder, in individual scripts ).<br/>
+More events will be added in future updates.
 
 Event names:
 - `FivePD::API::IsPlayerPerformingTrafficStop`<br/>
