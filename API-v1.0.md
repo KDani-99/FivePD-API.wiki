@@ -602,8 +602,7 @@ public class MyPlugin : FivePD.API.Plugin
 
 ## Converting old callouts
 
-[Example](https://github.com/KDani-99/FivePD-API-Private/commit/4f28faec50dcd8f72ba86fe4761458ee78371c0b)<br/>
-[Example](https://github.com/KDani-99/FivePD-API-Private/blob/master/Examples/Mugging.cs)
+[Examples](https://github.com/KDani-99/FivePD-API/tree/master/Examples/Callouts)<br/>
 
 Steps:
 - Change `using CalloutAPI;` to `using FivePD.API;`
