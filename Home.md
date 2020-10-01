@@ -1,3 +1,5 @@
+## This wiki is outdated, to learn more about the API, use the [up-to-date documentation website](https://docs.fivepd.com/). ([https://docs.fivepd.com/](https://docs.fivepd.com/)).
+
 Welcome to the FivePD-API wiki!
 
 Updates:
